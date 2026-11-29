@@ -1,4 +1,3 @@
-S
 /* מתכונים שיעל אוהבת במיוחד — direction 2a behavior.
    Single-select category filter + live text search, AND-combined.
    No build step: reads CATEGORIES / RECIPES from js/recipes-data.js. */
