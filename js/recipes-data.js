@@ -592,6 +592,13 @@ const RECIPES = [
     category: "פסטה",
     sourceLabel: "instagram.com",
     url: "https://www.instagram.com/p/Df7hdhkOEp4/",
-    photoUrl: null,
+    photoUrl: "assets/recipes/baked-ziti.jpg",
+  },
+  {
+    name: "עוגת תפוזים של נועה עינת",
+    category: "עוגות בחושות",
+    sourceLabel: "vinst.me",
+    url: "https://my.vinst.me/fs/f98d5c0aac9a345604a27ba288b6c16e/af3fe29ae477a3f011f1cdcee7dca715",
+    photoUrl: "assets/recipes/orange-cake.jpg",
   },
 ];
